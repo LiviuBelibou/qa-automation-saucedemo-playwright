@@ -9,6 +9,12 @@ The project demonstrates maintainable test design, reusable Page Objects,
 centralized test data, accessibility checks, cross-browser execution, automated
 code-quality checks, and continuous integration with GitHub Actions.
 
+## Watch the suite in action
+
+[Open the HTML report and checkout recording](https://liviubelibou.github.io/qa-automation-saucedemo-playwright/) · [Latest CI runs](https://github.com/LiviuBelibou/qa-automation-saucedemo-playwright/actions)
+
+The published report captures one local run of ten scenarios on Chromium, Firefox and WebKit. The separate Chromium recording uses a synthetic shopper and slowed actions. In the [checkout test](tests/checkout/checkout.spec.ts), I verify the selected item, price and order arithmetic before checking confirmation.
+
 ## Test coverage
 
 The framework contains ten independent scenarios:
