@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>SauceDemo · Browser test report</title>
+  <style>
+    body {
+      background: #f2f6fa;
+      color: #122844;
+      font: 16px/1.5 system-ui;
+      margin: 4% auto;
+      width: min(94%, 960px);
+    }
+    a {
+      color: #1854a1;
+    }
+    article,
+    section {
+      background: white;
+      border: 1px solid #d5e0ed;
+      border-radius: 16px;
+      overflow: auto;
+      padding: 3%;
+      margin: 18px 0;
+    }
+    article {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    h1,
+    h2 {
+      margin: 0;
+      line-height: 1.15;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+    }
+    strong,
+    td {
+      color: #08634c;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      text-align: left;
+    }
+    td,
+    th {
+      padding: 10px;
+      border-bottom: 1px solid #d5e0ed;
+    }
+    small {
+      color: #405673;
+      display: block;
+    }
+    video {
+      width: 100%;
+      border-radius: 8px;
+    }
+    @media (max-width: 680px) {
+      article {
+        display: block;
+      }
+      td,
+      th {
+        padding: 5px;
+        font-size: 12px;
+      }
+    }
+  </style>
+  <body>
+    <a href="https://github.com/LiviuBelibou/qa-automation-saucedemo-playwright"
+      >← Test repository</a
+    >
+    <article>
+      <div>
+        <strong>SAUCEDEMO / PLAYWRIGHT</strong>
+        <h1>30 of 30 passed</h1>
+        <p>
+          10 scenarios across three browsers in 22.0 seconds. No retries or
+          skips.
+        </p>
+        <small
+          >Local run · 2026-12-28 18:56 UTC · Synthetic checkout data</small
+        >
+      </div>
+      <div>
+        <video
+          controls
+          muted
+          playsinline
+          preload="metadata"
+          src="checkout.webm"
+        ></video
+        ><small
+          >Separate Chromium recording with slowed actions. A test user adds a
+          backpack, checks out and receives confirmation.</small
+        >
+      </div>
+    </article>
+    <section>
+      <h2>Browser results</h2>
+      <p>
+        Each cell shows the result and test duration. Parallel execution reduces
+        total run time.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Chromium</th>
+            <th>Firefox</th>
+            <th>WebKit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">
+              Login page has no serious or critical accessibility violations
+            </th>
+            <td>Pass <small>1.23 s</small></td>
+            <td>Pass <small>3.33 s</small></td>
+            <td>Pass <small>2.27 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">
+              Inventory page has no serious or critical accessibility violations
+            </th>
+            <td>Pass <small>1.36 s</small></td>
+            <td>Pass <small>3.72 s</small></td>
+            <td>Pass <small>2.82 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">Added product appears in the cart</th>
+            <td>Pass <small>0.99 s</small></td>
+            <td>Pass <small>2.94 s</small></td>
+            <td>Pass <small>2.23 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">User can remove a product from the cart</th>
+            <td>Pass <small>0.80 s</small></td>
+            <td>Pass <small>1.19 s</small></td>
+            <td>Pass <small>0.92 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">User can complete an order</th>
+            <td>Pass <small>1.07 s</small></td>
+            <td>Pass <small>1.15 s</small></td>
+            <td>Pass <small>1.36 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">Postal code is required</th>
+            <td>Pass <small>0.76 s</small></td>
+            <td>Pass <small>1.02 s</small></td>
+            <td>Pass <small>1.07 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">User can add a product to the cart</th>
+            <td>Pass <small>0.54 s</small></td>
+            <td>Pass <small>1.03 s</small></td>
+            <td>Pass <small>0.94 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">
+              User can sort products by price from low to high
+            </th>
+            <td>Pass <small>0.46 s</small></td>
+            <td>Pass <small>0.76 s</small></td>
+            <td>Pass <small>1.14 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">Standard user can log in successfully</th>
+            <td>Pass <small>0.50 s</small></td>
+            <td>Pass <small>0.89 s</small></td>
+            <td>Pass <small>0.73 s</small></td>
+          </tr>
+          <tr>
+            <th scope="row">Locked-out user cannot log in</th>
+            <td>Pass <small>0.44 s</small></td>
+            <td>Pass <small>0.85 s</small></td>
+            <td>Pass <small>0.75 s</small></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Accessibility assertions cover serious and critical axe violations on
+        two pages. Manual keyboard and screen reader checks remain separate.
+      </p>
+      <a
+        href="https://github.com/LiviuBelibou/qa-automation-saucedemo-playwright/actions"
+        >Latest CI results ↗</a
+      >
+    </section>
+  </body>
+</html>
